@@ -1,8 +1,8 @@
 # Pages and Tiles
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-030e86f7-7fff-5393-c97e-f98f6614cf5a"><div dir="ltr" style="margin-left:0pt;" align="left">
-  | Tile | Tile | Tile | Tile | Tile | Tile
--- | -- | -- | -- | -- | -- | --
+  | Tile | Tile | Tile | Tile | Tile | Tile | Tile
+-- | -- | -- | -- | -- | -- | -- | -- 
 Login Page | Login | Create an Account |   |   |   |  
 Home (follower) | Countdown | Welcome announcement | Recently Added Photos | Next Up | Recent Activity |  
 Home (owner) | Countdown | Welcome Announcement  |  Baby Arrival Announcement  |  Shortcuts (Add photo, event, item) | Next Up | Family Insights | Recent Activity |  
