@@ -5,7 +5,7 @@
 -- | -- | -- | -- | -- | -- | --
 Login Page | Login | Create an Account |   |   |   |  
 Home (follower) | Countdown | Welcome announcement | Recently Added Photos | Next Up | Recent Activity |  
-Home (owner) | Countdown | Baby Arrival Announcement  |  Shortcuts (Add photo, event, item) | Next Up | Family Insights | Recent Activity |  
+Home (owner) | Countdown | Welcome Announcement  |  Baby Arrival Announcement  |  Shortcuts (Add photo, event, item) | Next Up | Family Insights | Recent Activity |  
 Gallery (follower) | Photos |   |   |   |   |  
 Gallery (owner) | Photos | Add New Photo |   |   |   |  
 Calendar (follower) | Calendar | Upcoming/past Moments |   |   |   |  
