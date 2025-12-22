@@ -4,8 +4,8 @@
   | Tile | Tile | Tile | Tile | Tile | Tile
 -- | -- | -- | -- | -- | -- | --
 Login Page | Login | Create an Account |   |   |   |  
-Home (follower) | Countdown | Arrival announcement | Recently Added Photos | Next Up | Recent Activity |  
-Home (owner) | Countdown | Shortcuts (Add photo, event, item) | Next Up | Family Insights | Recent Activity |  
+Home (follower) | Countdown | Welcome announcement | Recently Added Photos | Next Up | Recent Activity |  
+Home (owner) | Countdown | Baby Arrival Announcement  |  Shortcuts (Add photo, event, item) | Next Up | Family Insights | Recent Activity |  
 Gallery (follower) | Photos |   |   |   |   |  
 Gallery (owner) | Photos | Add New Photo |   |   |   |  
 Calendar (follower) | Calendar | Upcoming/past Moments |   |   |   |  
@@ -23,8 +23,8 @@ Fun (owner) | Names/ Predictions | Add Name | Name Voting | Boy or Girl | Popula
 Tile | Criteria
 -- | --
 Countdown | Only for babies that have not been born, X days before expected due date
-Arrival Announcement | Only for babies that have not been born
-Announce Arrival | Only for babies that are born (stays for X days)
+Baby Arrival Announcement | Only for babies that have not been born
+Welcome Announcement | Only for babies that are born (stays for X days)
 Fun - Names | Only for babies that are not born
 Fun - Gender | Only for babies who don’t have a gender assigned or haven’t been born
 Fun - Date | Only for babies who haven’t been born or Announce Arrival hasn’t been triggered
