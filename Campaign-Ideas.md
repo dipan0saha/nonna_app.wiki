@@ -26,6 +26,8 @@ Don't just post links; become a helpful member of the community. New parents are
 
 - **Facebook Groups**: Search for "New Mom" or "First-Time Parent" groups in specific cities. Local groups often have higher trust levels.
 
+- Fuqua Whatsapp Group
+
 ## 2. The "Nonna" Content Strategy (Short-Form Video)
 
 Parents and grandparents are massive consumers of Reels and TikToks.
@@ -61,9 +63,28 @@ Avoid big influencers who charge thousands. Look for "Micro-influencers" (1k–1
 - **Waitlist Nurturing**: Collect emails on a simple landing page (using free tools like Mailchimp or Carrd). Send weekly "Distance Parenting" tips to keep them excited for the launch.
 - **Signature Marketing**: Every email you send to friends, family, or business contacts should have a link to the Nonna landing page in the signature.
 
+## 7. List of Babies for Pilot
+1. Paul and Cami Grundy
+2. Flor and Marcos Mitchell
+3. Marcos Hellbling
+4. Aldrin and Dina
+5. France and Yuri
+6. Juan and Clara
+7. Tatu
+8. Carlos Bonacera Family
+9. Ammar and Alina
+10. Erin
+11. Pure?
+12. Andy? (enriquito)
+13. Ilya NYIT
+14. Jose and Mayra Orellana (Javi)
+15. Paula Marriott
+16. Lucinda Zhang? 
+17. 
+
 ## Summary Checklist for Month 1
 
 - [ ] Set up a Landing Page: Use Carrd.co (very cheap/free) to collect emails.
 - [ ] Claim Social Handles: Instagram, TikTok, and a "Nonna" brand account on Reddit.
-- [ ] Find 10 Beta Testers: Get them from your personal network and ask for 1 video testimonial each.
+- [X] Find 10 Beta Testers: Get them from your personal network and ask for 1 video testimonial each.
 - [ ] Keyword Research: Identify the 5 main terms parents search for (e.g., "Family photo sharing," "Baby tracker for grandparents").
