@@ -10,7 +10,6 @@ Don't just post links; become a helpful member of the community. New parents are
 
 - **Reddit**: Engage in subreddits like r/NewParents, r/Mommit, r/Dads, and r/Parenting. Share the "why" behind Nonna—how it helps bridge the distance with grandparents.
 - **Facebook Groups**: Search for "New Mom" or "First-Time Parent" groups in specific cities. Local groups often have higher trust levels.
-- **Peanut App**: This is "Tinder for moms." It's a great place to meet your target audience 1-on-1 and mention Nonna during conversations about family distance.
 
 ## 2. The "Nonna" Content Strategy (Short-Form Video)
 
