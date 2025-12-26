@@ -9,6 +9,21 @@ Here are the best free and low-cost marketing options to start with:
 Don't just post links; become a helpful member of the community. New parents are often awake at odd hours looking for support.
 
 - **Reddit**: Engage in subreddits like r/NewParents, r/Mommit, r/Dads, and r/Parenting. Share the "why" behind Nonna—how it helps bridge the distance with grandparents.
+  * r/NewParents - Support, advice, and sharing for new parents with infants/toddlers; active discussions on early parenthood challenges and milestones.   
+  * r/BeyondTheBump - Community for current and experienced parents to celebrate child development, discuss parenting topics, and support each other after childbirth.   
+  * r/BabyBumps - Large, supportive group focused on all aspects of pregnancy, from conception to postpartum; ideal for sharing pregnancy journeys and connecting with expectant parents.   
+  * r/Parenting - Broad parenting community covering all age groups; great for sharing tools and experiences that help families stay connected.   
+  * r/Daddit - A space specifically for fathers to discuss parenting wins, challenges, and advice; authentic space for reaching tech-savvy dads.   
+  * r/Mommit - Supportive and vibrant forum for mothers to ask questions, share milestones, and connect around parenting experiences.   
+  * r/pregnant - Focused on pregnancy support, questions, tips, and community through every trimester; safe space for sharing resources and updates.   
+  * r/AttachmentParenting - Dedicated to attachment and connection-driven parenting methods; members value supportive, bonded family environments.   
+  * r/family - For all discussions about family relationships, dynamics, and staying connected—ideal for sharing communication solutions.   
+  * r/coparenting - Space for those navigating shared or long-distance parenting; open to resources that help families stay involved regardless of location.   
+  * r/stepparents - Offers support for step-parents and blended families—often discussing methods to build and maintain connections.   
+  * r/raisedbyempaths - Community focused on positive, nurturing family experiences; place for uplifting stories about emotional connection.   
+  * ​​r/internetparents - A virtual parent community offering advice and virtual caregiving to those needing support or perspective.   
+
+
 - **Facebook Groups**: Search for "New Mom" or "First-Time Parent" groups in specific cities. Local groups often have higher trust levels.
 
 ## 2. The "Nonna" Content Strategy (Short-Form Video)
