@@ -40,6 +40,7 @@
 18. Scott Pobiner?
 19. Dipan
 20. Aldrin's Nephews 
+21. Guga Guerses
 
 ## 3. Additional Channels
 1. Thiago's Daycare
