@@ -51,3 +51,21 @@
 - Test localized marketing on Moron and Evangelist areas
 - 
 
+## 5. Release Strategy
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-4160960f-7fff-2e34-96de-2e9bec65f742"><div dir="ltr" style="margin-left:0pt;" align="left">
+  | Friends and Family | MVP 1 | MVP 2 | MVP 3 | MVP 4
+-- | -- | -- | -- | -- | --
+Photos | x | x | x | x | x
+Calendar | x | x | x | x | x
+Registry | x | x | x | x | x
+Follow/UnfollowVote |   | x | x | x | x
+Baby Profile |   | x | x | x | x
+Notifications |   | x | x | x | x
+Alert to for friends and family to reach out to parent/mother |   | x | x | x | x
+Baby Countdown |   |   | x | x | x
+Baby Arrival Announcement |   |   | x | x | x
+Additional Languages |   |   |   | x | x
+Video and Voice Recordings |   |   |   |   | x
+Nonna AI |   |   |   |   | x
+
+</div></b>
