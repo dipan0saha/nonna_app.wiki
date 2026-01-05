@@ -35,49 +35,49 @@ Fun - Date | Only for babies who haven’t been born or Announce Arrival hasn’
 
 # Combined Unique Tile List
 
-| Tile Name | Description | Category | Access Level | Status | Associated Screens |
-|-----------|-------------|----------|--------------|--------|---------------------|
-| **Upcoming Events** | Shows a list of upcoming family events, such as baby showers or birthdays, to keep everyone informed. | Events | All Users | Planned | N/A |
-| **RSVP Tasks** | Manages responses to event invitations, helping organize attendance. | Events | All Users | Planned | N/A |
-| **Invitations Status (owner-only)** | Tracks the status of sent invitations for events, visible only to the event owner. | Events | Owner-only | Planned | N/A |
-| **Add Event** | Allows users to create and add new events to the calendar. | Events | All Users | Planned | Calendar (owner) |
-| **Calendar** | Displays a calendar view of events and important dates. | Events | All Users | Planned | Calendar (follower), Calendar (owner) |
-| **Milestone Ideas** | Suggests ideas for celebrating family milestones. | Events | All Users | Planned | Calendar (owner) |
-| **Next Up** | Shows what's coming next in events or tasks. | Events | All Users | Planned | Home (follower), Home (owner) |
-| **Popular Dates** | Highlights popular dates for events or predictions. | Events | All Users | Planned | Fun (follower), Fun (owner) |
-| **Upcoming/past Moments** | Displays both upcoming and past memorable moments. | Events | All Users | Planned | Calendar (follower), Calendar (owner) |
-| **Recent Photos** | Displays the latest photos uploaded by family members, highlighting recent memories. | Photos | All Users | Planned | Home (follower) |
-| **Gallery Favorites** | Highlights favorite photos from the family gallery. | Photos | All Users | Planned | N/A |
-| **Add New Photo** | Enables uploading new photos to the family gallery. | Photos | All Users | Planned | Gallery (owner) |
-| **Photos** | General view of all photos in the gallery. | Photos | All Users | Planned | Gallery (follower), Gallery (owner) |
-| **Recently Added Photos** | Shows photos added most recently. | Photos | All Users | Planned | Home (follower) |
-| **Registry Highlights** | Features key items from the baby registry, like top gifts or essentials needed. | Registry | All Users | Planned | N/A |
-| **Recent Purchases** | Lists items recently bought for the baby registry or family needs. | Registry | All Users | Planned | N/A |
-| **Registry Deals/Recommendations** | Suggests deals and recommendations for registry items based on popularity. | Registry | All Users | Planned | N/A |
-| **Add item** | Permits adding items to lists, like shopping or registry lists. | Registry | All Users | Planned | List (owner) |
-| **Needed Items** | Lists items still needed for the baby or family. | Registry | All Users | Planned | List (follower), List (owner) |
-| **Purchased Items** | Tracks items that have been purchased. | Registry | All Users | Planned | List (follower), List (owner) |
-| **Notifications** | Lists important alerts, such as new messages or updates from family members. | Social | All Users | Planned | N/A |
-| **Engagement Recap** | Summarizes recent family interactions and engagements. | Social | All Users | Planned | N/A |
-| **New Followers (owner-only)** | Notifies the owner about new people following the family page. | Social | Owner-only | Planned | N/A |
-| **Add Name** | Lets users suggest or add baby name ideas. | Social | All Users | Planned | Fun (owner) |
-| **Baby Arrival Announcement** | Announces the arrival of the baby with special messaging. | Social | All Users | Planned | Home (owner) |
-| **Boy or Girl** | A feature for voting or predicting the baby's gender. | Social | All Users | Planned | Fun (owner) |
-| **Family Insights** | Offers insights into family activities and trends. | Social | All Users | Planned | Home (owner) |
-| **Guess the Date** | Allows users to guess or vote on the baby's due date. | Social | All Users | Planned | Fun (follower), Fun (owner) |
-| **Name Voting** | Enables voting on suggested baby names. | Social | All Users | Planned | Fun (owner) |
-| **Names/ Predictions** | Combines name suggestions with predictions or polls. | Social | All Users | Planned | Fun (follower), Fun (owner) |
-| **Recent Activity** | Summarizes recent app activities and updates. | Social | All Users | Planned | Home (follower), Home (owner) |
-| **Suggest Name** | Allows suggesting baby names for consideration. | Social | All Users | Planned | Fun (follower) |
-| **Vote for Baby Names** | A voting system for choosing baby names. | Social | All Users | Planned | Fun (follower) |
-| **Vote for Gender** | Lets users vote on the predicted gender. | Social | All Users | Planned | Fun (follower) |
-| **Due Date Countdown** | Shows a countdown timer to the baby's expected due date. | Utility | All Users | Planned | N/A |
-| **Checklist/Onboarding (owner-only)** | Provides a checklist for setting up the app, visible only to the owner. | Utility | Owner-only | Planned | N/A |
-| **Storage Usage (owner-only)** | Displays how much storage space is used for photos and data, for the owner. | Utility | Owner-only | Planned | N/A |
-| **System Announcements** | Shares important updates or announcements from the app system. | Utility | All Users | Planned | N/A |
-| **AI Suggestions** | Provides AI-generated suggestions for names, items, or events. | Utility | All Users | Planned | List (owner) |
-| **Countdown** | General countdown timers for various milestones. | Utility | All Users | Planned | Home (follower), Home (owner) |
-| **Create an Account** | Guides new users through account creation. | Utility | All Users | Planned | Login Page |
-| **Login** | Handles user login to access the app. | Utility | All Users | Planned | Login Page |
-| **Shortcuts (Add photo, event, item)** | Quick access buttons to add photos, events, or items. | Utility | All Users | Planned | Home (owner) |
-| **Welcome Announcement** | Welcomes new users or announces app features. | Utility | All Users | Planned | Home (follower) |
+| Tile Name | Description | Category | Access Level | Associated Screens |
+|-----------|-------------|----------|--------------|---------------------|
+| **Upcoming Events** | Shows a list of upcoming family events, such as baby showers or birthdays, to keep everyone informed. | Events | All | N/A |
+| **RSVP Tasks** | Manages responses to event invitations, helping organize attendance. | Events | All | N/A |
+| **Invitations Status (owner-only)** | Tracks the status of sent invitations for events, visible only to the event owner. | Events | Owner | N/A |
+| **Add Event** | Allows users to create and add new events to the calendar. | Events | All | Calendar |
+| **Calendar** | Displays a calendar view of events and important dates. | Events | All | Calendar |
+| **Milestone Ideas** | Suggests ideas for celebrating family milestones. | Events | All | Calendar |
+| **Next Up** | Shows what's coming next in events or tasks. | Events | All | Home |
+| **Popular Dates** | Highlights popular dates for events or predictions. | Events | All | Fun |
+| **Upcoming/past Moments** | Displays both upcoming and past memorable moments. | Events | All | Calendar |
+| **Recent Photos** | Displays the latest photos uploaded by family members, highlighting recent memories. | Photos | All | Home |
+| **Gallery Favorites** | Highlights favorite photos from the family gallery. | Photos | All | N/A |
+| **Add New Photo** | Enables uploading new photos to the family gallery. | Photos | All | Gallery |
+| **Photos** | General view of all photos in the gallery. | Photos | All | Gallery |
+| **Recently Added Photos** | Shows photos added most recently. | Photos | All | Home |
+| **Registry Highlights** | Features key items from the baby registry, like top gifts or essentials needed. | Registry | All | N/A |
+| **Recent Purchases** | Lists items recently bought for the baby registry or family needs. | Registry | All | N/A |
+| **Registry Deals/Recommendations** | Suggests deals and recommendations for registry items based on popularity. | Registry | All | N/A |
+| **Add item** | Permits adding items to lists, like shopping or registry lists. | Registry | All | List |
+| **Needed Items** | Lists items still needed for the baby or family. | Registry | All | List |
+| **Purchased Items** | Tracks items that have been purchased. | Registry | All | List |
+| **Notifications** | Lists important alerts, such as new messages or updates from family members. | Social | All | N/A |
+| **Engagement Recap** | Summarizes recent family interactions and engagements. | Social | All | N/A |
+| **New Followers (owner-only)** | Notifies the owner about new people following the family page. | Social | Owner | N/A |
+| **Add Name** | Lets users suggest or add baby name ideas. | Social | All | Fun |
+| **Baby Arrival Announcement** | Announces the arrival of the baby with special messaging. | Social | All | Home |
+| **Boy or Girl** | A feature for voting or predicting the baby's gender. | Social | All | Fun |
+| **Family Insights** | Offers insights into family activities and trends. | Social | All | Home |
+| **Guess the Date** | Allows users to guess or vote on the baby's due date. | Social | All | Fun |
+| **Name Voting** | Enables voting on suggested baby names. | Social | All | Fun |
+| **Names/ Predictions** | Combines name suggestions with predictions or polls. | Social | All | Fun |
+| **Recent Activity** | Summarizes recent app activities and updates. | Social | All | Home |
+| **Suggest Name** | Allows suggesting baby names for consideration. | Social | All | Fun |
+| **Vote for Baby Names** | A voting system for choosing baby names. | Social | All | Fun |
+| **Vote for Gender** | Lets users vote on the predicted gender. | Social | All | Fun |
+| **Due Date Countdown** | Shows a countdown timer to the baby's expected due date. | Utility | All | N/A |
+| **Checklist/Onboarding (owner-only)** | Provides a checklist for setting up the app, visible only to the owner. | Utility | Owner | N/A |
+| **Storage Usage (owner-only)** | Displays how much storage space is used for photos and data, for the owner. | Utility | Owner | N/A |
+| **System Announcements** | Shares important updates or announcements from the app system. | Utility | All | N/A |
+| **AI Suggestions** | Provides AI-generated suggestions for names, items, or events. | Utility | All | List |
+| **Countdown** | General countdown timers for various milestones. | Utility | All | Home |
+| **Create an Account** | Guides new users through account creation. | Utility | All | Login |
+| **Login** | Handles user login to access the app. | Utility | All | Login |
+| **Shortcuts (Add photo, event, item)** | Quick access buttons to add photos, events, or items. | Utility | All | Home |
+| **Welcome Announcement** | Welcomes new users or announces app features. | Utility | All | Home |
