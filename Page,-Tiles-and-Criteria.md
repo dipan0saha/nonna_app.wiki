@@ -32,7 +32,7 @@ Fun - Date | Only for babies who haven’t been born or Announce Arrival hasn’
 </div></b>
 
 
-# Combined Unique Tile List:
+# Combined Unique Tile List
 
 - **Upcoming Events**: Shows a list of upcoming family events, such as baby showers or birthdays, to keep everyone informed.
 - **Recent Photos**: Displays the latest photos uploaded by family members, highlighting recent memories.
